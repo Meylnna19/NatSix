@@ -1,6 +1,6 @@
 {
-    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.9/NatSix.apk",
-    "notes": "Force close saat ganti warna pakai roda warna sudah diperbaiki, ada animasi perpindahan yang halus, dan pop up update otomatis muncul saat aplikasi dibuka.",
-    "versionCode": 16,
-    "versionName": "1.9"
+    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.9.1/NatSix.apk",
+    "notes": "Garis pembanding sebelum dan sesudah mengikuti jari dan bisa di-zoom, ada pop up konfirmasi sebelum berhenti atau menutup, blur lebih real-time, tombol pilih dan HD-in berjejer, loading foto dan video lebih cepat, dan membatalkan HD video lebih responsif.",
+    "versionCode": 17,
+    "versionName": "1.9.1"
 }
