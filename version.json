@@ -1,6 +1,6 @@
 {
-    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.4.2/NatSix.apk",
-    "notes": "Pop up pemberitahuan update diperbaiki, sekarang cek update jalan tiap app dibuka dan kembali ke depan. Ada juga tombol Cek update manual biar bisa ngecek kapan pun.",
-    "versionCode": 10,
-    "versionName": "1.4.2"
+    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.5/NatSix.apk",
+    "notes": "Blur liquid glass sekarang real-time mengikuti scroll, semua tombol jadi kaca blur, dan tema kembali satu tombol kayak awal tanpa pop up.",
+    "versionCode": 11,
+    "versionName": "1.5"
 }
