@@ -1,6 +1,6 @@
 {
-    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.8.1/NatSix.apk",
-    "notes": "Indikator kapsul pilihan sekarang tepat di tengah sel aktif, tidak bergeser lagi dari teksnya.",
-    "versionCode": 15,
-    "versionName": "1.8.1"
+    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.9/NatSix.apk",
+    "notes": "Force close saat ganti warna pakai roda warna sudah diperbaiki, ada animasi perpindahan yang halus, dan pop up update otomatis muncul saat aplikasi dibuka.",
+    "versionCode": 16,
+    "versionName": "1.9"
 }
