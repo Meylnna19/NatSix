@@ -1,6 +1,6 @@
 {
-    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.4.1/NatSix.apk",
-    "notes": "Opsi resolusi dan FPS di HD Video sekarang berbentuk kapsul dengan tanda pilihan yang jelas, jadi tidak bingung lagi mana yang kepilih. Efek kaca liquid glass juga ditambah blur ala HyperOS biar makin terasa melayang.",
-    "versionCode": 9,
-    "versionName": "1.4.1"
+    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.4.2/NatSix.apk",
+    "notes": "Pop up pemberitahuan update diperbaiki, sekarang cek update jalan tiap app dibuka dan kembali ke depan. Ada juga tombol Cek update manual biar bisa ngecek kapan pun.",
+    "versionCode": 10,
+    "versionName": "1.4.2"
 }
