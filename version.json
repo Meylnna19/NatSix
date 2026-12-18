@@ -1,6 +1,6 @@
 {
-    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.5/NatSix.apk",
-    "notes": "Blur liquid glass sekarang real-time mengikuti scroll, semua tombol jadi kaca blur, dan tema kembali satu tombol kayak awal tanpa pop up.",
-    "versionCode": 11,
-    "versionName": "1.5"
+    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.6/NatSix.apk",
+    "notes": "Ada tombol pengaturan lingkaran di pojok kanan bawah: tema, saklar dan intensitas blur, dan wallpaper latar sekarang diatur dari sana. Blur liquid glass diperbaiki supaya sejajar dan halus, tab default saat dibuka adalah Download, dan package aplikasi berganti jadi com.inayy.natsix sehingga versi ini terpasang sebagai aplikasi baru.",
+    "versionCode": 12,
+    "versionName": "1.6"
 }
