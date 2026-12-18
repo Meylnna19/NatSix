@@ -1,6 +1,6 @@
 {
-    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.7/NatSix.apk",
-    "notes": "Blur liquid glass sekarang real-time mengikuti scroll, dan ada roda warna di pengaturan buat ganti warna UI aplikasi sesuka hati.",
-    "versionCode": 13,
-    "versionName": "1.7"
+    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.8/NatSix.apk",
+    "notes": "Perbaikan tampilan besar-besaran, dan warna default aplikasi sekarang midnight purple.",
+    "versionCode": 14,
+    "versionName": "1.8"
 }
