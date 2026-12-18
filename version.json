@@ -1,6 +1,6 @@
 {
-    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.8/NatSix.apk",
-    "notes": "Perbaikan tampilan besar-besaran, dan warna default aplikasi sekarang midnight purple.",
-    "versionCode": 14,
-    "versionName": "1.8"
+    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.8.1/NatSix.apk",
+    "notes": "Indikator kapsul pilihan sekarang tepat di tengah sel aktif, tidak bergeser lagi dari teksnya.",
+    "versionCode": 15,
+    "versionName": "1.8.1"
 }
