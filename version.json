@@ -1,6 +1,6 @@
 {
-    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.4/NatSix.apk",
-    "notes": "HD Video sekarang punya opsi resolusi 1080p, 2K, dan 4K, plus opsi +30fps. Perkiraan hasil tampil sebelum proses, dan bila HP tidak mendukung resolusi tujuan app menyarankan turun resolusi.",
-    "versionCode": 8,
-    "versionName": "1.4"
+    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.4.1/NatSix.apk",
+    "notes": "Opsi resolusi dan FPS di HD Video sekarang berbentuk kapsul dengan tanda pilihan yang jelas, jadi tidak bingung lagi mana yang kepilih. Efek kaca liquid glass juga ditambah blur ala HyperOS biar makin terasa melayang.",
+    "versionCode": 9,
+    "versionName": "1.4.1"
 }
