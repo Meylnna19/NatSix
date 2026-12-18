@@ -1,6 +1,6 @@
 {
-  "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.3.2/NatSix.apk",
-  "notes": "Perbaikan tampilan: ghosting saat scroll dan pindah tab hilang, indikator tab pas dan label terbaca penuh, tombol terakhir tidak tertutup bottom navigation, plus pop up pemberitahuan update.",
-  "versionCode": 7,
-  "versionName": "1.3.2"
+    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.4/NatSix.apk",
+    "notes": "HD Video sekarang punya opsi resolusi 1080p, 2K, dan 4K, plus opsi +30fps. Perkiraan hasil tampil sebelum proses, dan bila HP tidak mendukung resolusi tujuan app menyarankan turun resolusi.",
+    "versionCode": 8,
+    "versionName": "1.4"
 }
