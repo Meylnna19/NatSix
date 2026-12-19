@@ -1,6 +1,6 @@
 {
-    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.9.4/NatSix.apk",
-    "notes": "Perbaikan HD video yang berhenti di tengah proses, sekarang tidak menggantung selamanya kalau videonya berhenti diproses.",
-    "versionCode": 20,
-    "versionName": "1.9.4"
+    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.9.5/NatSix.apk",
+    "notes": "Nama file hasil sekarang NatSix, bukan Kamui lagi. Tombol TUTUP di hasil HD video sekarang nanya konfirmasi dulu sebelum menutup.",
+    "versionCode": 21,
+    "versionName": "1.9.5"
 }
