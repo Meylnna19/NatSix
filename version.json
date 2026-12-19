@@ -1,6 +1,6 @@
 {
-    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.9.3/NatSix.apk",
-    "notes": "Tampilan font baru ala mobil sport, judul dan heading huruf lebar berjarak, tombol dan teks lebih bersih.",
-    "versionCode": 19,
-    "versionName": "1.9.3"
+    "apkUrl": "https://github.com/Meylnna19/NatSix/releases/download/v1.9.4/NatSix.apk",
+    "notes": "Perbaikan HD video yang berhenti di tengah proses, sekarang tidak menggantung selamanya kalau videonya berhenti diproses.",
+    "versionCode": 20,
+    "versionName": "1.9.4"
 }
